@@ -15,7 +15,7 @@ if choice == "1":
     ydl_opts = {'format': 'bestvideo[height<=1080]+bestaudio/best', 'merge_output_format': 'mp4'}
 elif choice == "2":
     print("Preparing Audio...")
-    ydl_opts = {'format': 'bestvideo/best', 'postprocessors': [{'key': 'FFmpegExtractAudio', 'preferredcodec': 'mp3', 'preferredquality': '192'}]}
+    ydl_opts = {'format': 'bestaudio/best', 'postprocessors': [{'key': 'FFmpegExtractAudio', 'preferredcodec': 'mp3', 'preferredquality': '192'}]}
 else:
     print("Invalid choice!") 
 
